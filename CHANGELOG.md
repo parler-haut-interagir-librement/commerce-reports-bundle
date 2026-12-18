@@ -6,6 +6,23 @@ All notable changes to `phil/commerce-reports-bundle` will be documented in this
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.2.2-alpha - 2026-12-18
+
+### Changed
+
+- Requires `phil/ddd-bundle` 0.5 and `phil/ddd` 0.1, the shared vocabulary of the bundles with a Domain layer.
+  `InvalidFigure` implements `Phil\Ddd\Exception\DomainError`: an application catches it with the other errors of the
+  domain in a single `catch`.
+- Requires `phil/commerce-bundle` 0.6, the minor version released with it, and no earlier one.
+- The development requirements take `phil/commerce-logistics-bundle` 0.6, the minor version released with it, and no
+  earlier one.
+- The development requirements take `phil/commerce-pos-bundle` 0.4, the minor version released with it, and no earlier
+  one.
+
+### Security
+
+- Requires `phil/reporting-bundle` 0.4.3-alpha, its latest security release; earlier versions are no longer accepted.
+
 ## 0.2.1-alpha - 2026-12-16
 
 ### Changed

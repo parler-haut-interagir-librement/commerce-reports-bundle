@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=f283a6e43f78aea15fcde7adfe8891bea18c73af71c7efbfdeb718a9d82448f4 -->
+<!-- phil-dev source-sha256=e4d68697ea601a0691a4550294ccd5c5b75abe3bc2b6a702d3d9a582ef149ae2 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,24 @@
 Tous les changements notables de `phil/commerce-reports-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.2.2-alpha - 2026-12-18
+
+### Modifié
+
+- Exige `phil/ddd-bundle` 0.5 et `phil/ddd` 0.1, le vocabulaire commun des bundles qui ont une couche Domain.
+  `InvalidFigure` implémente `Phil\Ddd\Exception\DomainError` : une application l'attrape avec les autres erreurs du
+  domaine d'un seul `catch`.
+- Exige `phil/commerce-bundle` 0.6, la version mineure qui sort avec lui, et aucune plus ancienne.
+- Les dépendances de développement prennent `phil/commerce-logistics-bundle` 0.6, la version mineure qui sort avec lui,
+  et aucune plus ancienne.
+- Les dépendances de développement prennent `phil/commerce-pos-bundle` 0.4, la version mineure qui sort avec lui, et
+  aucune plus ancienne.
+
+### Sécurité
+
+- Exige `phil/reporting-bundle` 0.4.3-alpha, son dernier correctif de sécurité ; les versions antérieures ne sont plus
+  acceptées.
 
 ## 0.2.1-alpha - 2026-12-16
 
