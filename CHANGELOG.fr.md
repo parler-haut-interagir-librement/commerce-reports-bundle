@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=e71c87f0cfacecac0ed9872109f58ef1054c0b003475e70009ed161fb4501744 -->
+<!-- phil-dev source-sha256=c9bd2322d2efcdde713238600b3474fe6280803fa38951c3b79e1016294b78b1 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,19 @@
 Tous les changements notables de `phil/commerce-reports-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.2.4-alpha - 2026-12-26
+
+### Modifié
+
+- Les dépendances de développement prennent `phil/commerce-pos-bundle` 0.5, la version mineure qu'ouvre sa branche
+  principale, et aucune plus ancienne.
+- Accepte `phil/commerce-bundle` 0.7, la version mineure qu'ouvre sa branche principale, ainsi que 0.6.
+
+### Sécurité
+
+- Exige `phil/reporting-bundle` 0.4.5-alpha, sa dernière version de sécurité ; les versions antérieures ne sont plus
+  acceptées.
 
 ## 0.2.3-alpha - 2026-12-22
 
