@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=f0881180d1d03e833d6ab1c79caa0017123fd2bfbafc05432b5256aa97a3ed57 -->
+<!-- phil-dev source-sha256=d1e31ca433964889070e405a573cfb08eb4ac9cc8735168fb52e9e9965e70a20 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,14 @@
 Tous les changements notables de `phil/commerce-reports-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.2.6-alpha - 2027-01-01
+
+### Modifié
+
+- Accepte `phil/ddd-bundle` 0.7, la version mineure qu'ouvre sa branche principale, ainsi que 0.5 et 0.6.
+- Accepte `phil/commerce-bundle` 0.9, la version mineure qu'ouvre sa branche principale, ainsi que 0.8.
+- Accepte `phil/commerce-pos-bundle` 0.7, la version mineure qu'ouvre sa branche principale, ainsi que 0.6.
 
 ## 0.2.5-alpha - 2026-12-29
 
